@@ -45,7 +45,7 @@
 
 ## 仓库常用
 
-- 当前方向：`plans/direction.md`（课件库转向服务一节完整的课，含三维实验计划）。
+- 当前方向：`plans/direction.md`（每题都能可视化的题库 + 给 Agent 接入的 MCP；分步课暂停）。待办见 `plans/backlog.md`。
 
 - 全套检查：`cd app && npm run verify`（构建、测试、文档检查、课件校验）。
 - 单个课件校验：`cd app && npx tsx scripts/genui.ts validate ../lessons/<文件>.md`。
